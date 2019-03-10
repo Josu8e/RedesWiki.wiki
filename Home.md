@@ -1,1 +1,1 @@
-Welcome to the RedesWiki wiki!
+Esta wiki tiene la finalidad de ayudar a una persona con conocimientos básicos en redes determinar las fortalezas del los algoritmos EIGRP y OSPF.
