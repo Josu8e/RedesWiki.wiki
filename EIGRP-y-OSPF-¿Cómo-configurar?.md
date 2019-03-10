@@ -1,9 +1,9 @@
-# Enrutamientos OSPF y IGP
+
 ## Autores
 * Josue Esquivel
 * Jose Herrera
 * Julio Montano
-* Kevin López Ubau 
+* Kevin López
 
 ## Ejemplos de implementación
 
