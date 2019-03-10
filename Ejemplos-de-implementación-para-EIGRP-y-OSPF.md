@@ -1,4 +1,3 @@
-## Ejemplos de implementación
 
 Ejemplo para **EIGRP**, para la implementación de la configuración del algoritmo EIGRP se utilizaría en redes en las que por ejemplo se tienen dispositivos únicamente de marca Cisco, además también se utiliza en casos en los que no se espera gran escalabilidad de la red, no se tiene un consultor experto en redes ya que el algoritmo EIGRP es relativamente mucho más fácil de configurar comparado con el OSPF, otro de los aspectos es que el EIGRP no requiere mucha capacidad de procesamiento, por lo que viene bien cuando se tiene un presupuesto limitado.
 
